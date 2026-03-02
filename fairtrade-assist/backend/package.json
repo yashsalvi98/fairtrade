@@ -1,0 +1,16 @@
+{
+  "name": "fairtrade-assist-backend",
+  "version": "1.0.0",
+  "description": "FairTrade Assist - Backend Lambda Functions",
+  "main": "lambda/askAI.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.450.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
